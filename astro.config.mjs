@@ -21,7 +21,7 @@ const referenciaSoloEnDesarrollo = {
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://hakui-medical.vercel.app',
+  site: 'https://hakui-medical.onilabs-dev.workers.dev',
   output: 'static',
   integrations: [react(), referenciaSoloEnDesarrollo],
   vite: {
